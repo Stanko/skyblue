@@ -24,15 +24,9 @@ available by ``offset-xm-#`` ``offset-sm-#``
 
 I made it for my own needs. Feel free to use it and abuse it, in both free and commercial products.
 
-## Examples
-
-A website made using this framework:
-
-* [Tesla Smart House](http://teslasmarthouse.com)
-
 ## Icons
 
-I included [great stroke icons](http://themes-pixeden.com/font-demos/7-stroke/index.html) by Pixeden.
+I included great stroke icons by Pixeden.
 
 ## License
 
